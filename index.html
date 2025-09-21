@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CornGuard - Home</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <h1><img src="corn 3.jpg" class="icon"> CornGuard</h1>
+    <div class="header-right">
+      <div class="menu-dropdown">
+        <button class="menu-btn">Menu ▼</button>
+        <div class="menu-content">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="history.html">History</a>
+        </div>
+      </div>
+      <select id="languageSelect" onchange="changeLanguage()">
+        <option value="en">English</option>
+        <option value="mr">Marathi</option>
+        <option value="hi">Hindi</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<section id="home">
+  <h2 id="diagnosisHeading">Corn Disease Diagnosis</h2>
+
+  <label id="symptomLabel" for="symptomSelect">Select Symptoms:</label>
+  <select id="symptomSelect"></select>
+
+  <label id="uploadLabel" for="imageUpload">Upload Corn Image:</label>
+  <input type="file" id="imageUpload" accept="image/*">
+
+  <button onclick="diagnose()">Diagnose</button>
+  <button onclick="downloadPDF()">Download PDF</button>
+
+  <div id="result"></div>
+</section>
+</body>
+</html>

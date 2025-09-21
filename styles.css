@@ -1,0 +1,189 @@
+/* Body with background wallpaper */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('corn.jpg') no-repeat center center fixed;
+  background-size: cover; /* full page wallpaper */
+  color: #333;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(46,125,50,0.95); /* semi-transparent dark green */
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Title */
+header h1 {
+  color: #ffeb3b;
+  margin: 0;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Corn Icon */
+.icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* Right-side menu */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Dropdown Menu */
+.menu-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.menu-btn {
+  background: #66bb6a;
+  color: white;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.menu-btn:hover {
+  background: #2e7d32;
+}
+
+.menu-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #e8f5e9;
+  min-width: 150px;
+  border-radius: 5px;
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.menu-content a {
+  color: #2e7d32;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.menu-content a:hover {
+  background-color: #c8e6c9;
+}
+
+/* Show dropdown on hover */
+.menu-dropdown:hover .menu-content {
+  display: block;
+}
+
+/* Language Selector */
+#languageSelect {
+  padding: 4px 6px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Sections / Cards */
+section {
+  padding: 40px 20px;
+  max-width: 650px;
+  margin: 120px auto 40px auto;
+  background: rgba(255, 255, 255, 0.85); /* semi-transparent card */
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Section Headings */
+section h2 {
+  color: #2e7d32;
+  border-bottom: 2px solid #c8e6c9;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Labels, Selects, Inputs */
+label, select, input {
+  display: block;
+  margin: 12px 0;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  margin: 8px 5px 0 0;
+  padding: 10px 18px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* Result Box */
+#result {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* About / Contact / History */
+#about, #contact, #historySection {
+  background: rgba(255,255,255,0.85);
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Responsive */
+@media screen and (max-width: 700px) {
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .header-right {
+    margin-top: 10px;
+  }
+  section {
+    margin: 140px 10px 40px 10px;
+    padding: 30px 15px;
+  }
+}
